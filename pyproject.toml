@@ -54,7 +54,7 @@ dev = [
     "ruff>=0.17.2,<0.18",
     "pyright==1.1.414",
     "pre-commit>=4.7",
-    "commitizen>=4.19.3,<4.20",
+    "commitizen>=4.19.3,<4.21",
 ]
 
 [project.urls]
